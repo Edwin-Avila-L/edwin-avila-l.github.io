@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.edwin_avila_l.twa",
+        "sha256_cert_fingerprints": ["D7:A7:BA:BA:5C:C1:39:52:8E:63:78:EC:FA:3A:9F:66:37:7A:D5:A7:E0:70:4C:B9:1E:F6:65:DD:A0:32:8A:BD"]
+      }
+    }]
